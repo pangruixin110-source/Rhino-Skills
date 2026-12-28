@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "execution_version": "9.1.26315.13002",
+  "native_cases": 6,
+  "native_probes": 14,
+  "invalid_geometry_rejected": 4,
+  "invalid_quality_inputs_rejected": 4,
+  "legacy_cap_area": 1057186274.9386908,
+  "correct_cap_area": 35834807.37265342,
+  "actual_saved_old_valid_solid_membranes_detected": 2,
+  "rhino8_format_roundtrip_passed": true,
+  "rhino8_host_execution_tested": false,
+  "user_model_modified": false,
+  "parameter_table_changed": false
+}

@@ -1,0 +1,36 @@
+{
+  "2F": {
+    "footprint_symmetric_difference_mm2": 0.0,
+    "CAD_line_network_hausdorff_mm": 4.833778957558614e-06,
+    "missing_cad_edges_length_mm": 0.0,
+    "extra_edges_length_mm": 0.0,
+    "overlap_area_mm2": 0.0
+  },
+  "3F": {
+    "footprint_symmetric_difference_mm2": 0.0003024434271913754,
+    "CAD_line_network_hausdorff_mm": 7.15877561382146e-08,
+    "missing_cad_edges_length_mm": 0.0,
+    "extra_edges_length_mm": 0.0,
+    "overlap_area_mm2": 3.612041473388672e-05
+  },
+  "preserved_voids": [
+    {
+      "hole": 5,
+      "filled_area_mm2": 0.0
+    },
+    {
+      "hole": 6,
+      "filled_area_mm2": 0.0
+    },
+    {
+      "hole": 7,
+      "filled_area_mm2": 0.0
+    }
+  ],
+  "ramp": {
+    "slope": 0.1,
+    "lower": 4800,
+    "upper": 5400
+  },
+  "passed": true
+}

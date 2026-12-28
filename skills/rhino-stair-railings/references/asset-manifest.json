@@ -1,0 +1,19 @@
+{
+  "source": "2026-11-20 UID168 用户示例，仅供同样式复用",
+  "files": [
+    {
+      "asset": "handrail-reference.3dm",
+      "original_name": "20261120 楼梯栏杆制作.3dm",
+      "sha256": "e1afdc4dee69a2438f584441bee7b3fe91db50bec16fa3ae86273c61ce3f90e2",
+      "bytes": 1085290,
+      "original_sha256": "6ea1bc26d738cfe6fef7f2e3c836eb23254fee69875d68f7d724e91fcd8dfacf"
+    },
+    {
+      "asset": "railing-template.gh",
+      "original_name": "20261120 扶梯栏杆制作.gh",
+      "sha256": "3d0f8822a36eb6d7e9850637c382934f35ac1c5b934438c2ca6ef463e251dcf3",
+      "bytes": 8337,
+      "original_sha256": "3d0f8822a36eb6d7e9850637c382934f35ac1c5b934438c2ca6ef463e251dcf3"
+    }
+  ]
+}

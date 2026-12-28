@@ -1,0 +1,36 @@
+{
+  "upstream": "https://github.com/char-papadopoulos/stairsgen-plugin",
+  "source_version": "1.4.0 snapshot already used in this project",
+  "changes": [
+    "isolated namespace",
+    "BuildFromLayout public CAD entry",
+    "optional exact CAD section mapping in SidePoint",
+    "public wrappers reusing SlabFaces, Prism, JoinPlanarFaces"
+  ],
+  "files": [
+    {
+      "file": "StairLayout.cs",
+      "original_sha256": "d0ae77beeb3ff001598e26f3d75f3f33fd440082839e4b935819d1b82bba2d9a",
+      "adapted_sha256": "267b778d3ddf4fe7917c3e2db6ecb8418fdfdedf70139cb7e05efa026391d8e5",
+      "public_sha256": "32b30888daab6b920100fbe7127ed9de8f3c3e5a9399524f849327f0c9f80329"
+    },
+    {
+      "file": "StairGeometry.cs",
+      "original_sha256": "1fce4fa079e909540577f6b7cd53b905cc73ae9b470afd670b6c044f8c6acd0d",
+      "adapted_sha256": "86e824d07043a0d769aa13a98f88e42248f3f150b9d2d2968dc155c403b80558",
+      "public_sha256": "3781f8c10aae6989e4c1c308be70117ab6acf7b2f10a58332fb7953fa23afd03"
+    },
+    {
+      "file": "StairOptions.cs",
+      "original_sha256": "1d8bb63b5c80b72bd378d09c870a3ed66ec37a55b208273ab7255db4d0efb3f9",
+      "adapted_sha256": "2369d736f8a8bb3d5d5d7273ec4a6b1a4c6d8fb8f7ddcaaf7b60903ec16b70e0",
+      "public_sha256": "55beb1b65bb18a799512bb9179b6e6e3cdabcfe58500834bfc0b757832b890a6"
+    },
+    {
+      "file": "RailBuilder.cs",
+      "original_sha256": "19a5b07ec0d5b2bcdb4f519715156e07803da55f7c621a800b80f1ebc4a1e9b8",
+      "adapted_sha256": "3f08416361c6a35a33d9a3c07ee0e75a4bca83899b1ba10f70f72c7bc75d36e3",
+      "public_sha256": "303078e6116135407218335fbf2ca9f7cd0fa8a4781e322e1916e971ab10c530"
+    }
+  ]
+}

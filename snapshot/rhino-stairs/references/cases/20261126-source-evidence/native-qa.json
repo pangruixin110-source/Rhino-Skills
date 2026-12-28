@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "open_assemblies": [
+    {
+      "key": "south",
+      "body_parts": 1,
+      "side_parts": 2,
+      "open": true
+    },
+    {
+      "key": "middle",
+      "body_parts": 1,
+      "side_parts": 2,
+      "open": true
+    },
+    {
+      "key": "north",
+      "body_parts": 1,
+      "side_parts": 2,
+      "open": true
+    },
+    {
+      "key": "long",
+      "body_parts": 1,
+      "side_parts": 1,
+      "open": true
+    },
+    {
+      "key": "grand",
+      "body_parts": 1,
+      "side_parts": 1,
+      "open": true
+    }
+  ],
+  "skin_solids": 70,
+  "handrail_centerline_samples": 948,
+  "handrails_continuous_solids": 12,
+  "post_actual_surface_and_mesh_checks": 1087,
+  "post_length_min": 1099.9999999999982,
+  "post_length_max": 1259.905360529012,
+  "all_non_target_unchanged": 5863,
+  "source_side_face_area_preserved": true
+}

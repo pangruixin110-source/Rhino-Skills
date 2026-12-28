@@ -1,0 +1,2 @@
+import Rhino,json,os
+r='.//artifacts/south-update-20261117/';other=Rhino.RhinoDoc.FromRuntimeSerialNumber(268435458);path=r+'CAD参考-会话恢复.3dm';assert not os.path.exists(path);opts=Rhino.FileIO.FileWriteOptions();opts.FileVersion=8;opts.UpdateDocumentPath=True;assert other.WriteFile(path,opts);result={'model_path':doc.Path,'model_modified':doc.Modified,'cad_path':other.Path,'cad_modified':other.Modified,'cad_saved':True};json.dump(result,open(r+'recovery-status.json','w'),ensure_ascii=False,indent=2)

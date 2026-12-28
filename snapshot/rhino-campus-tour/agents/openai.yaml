@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino 校园漫游"
+  short_description: "把 Rhino 建筑模型做成可离线使用的三维校园漫游网页"
+  default_prompt: "使用 $rhino-campus-tour 把指定 Rhino 模型制作成可离线打开的校园漫游网页。"

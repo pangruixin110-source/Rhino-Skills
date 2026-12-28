@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜平面实体内核"
+  short_description: "为直边墙板楼梯构造封闭外壳，检查真实材料、内环和外露差分封面"
+  default_prompt: "使用 $rhino-planar-solids 构造本次直边闭合实体，并独立核对内环、表面积、体积与空洞。"

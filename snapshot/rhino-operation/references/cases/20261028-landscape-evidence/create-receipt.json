@@ -1,0 +1,34 @@
+{
+  "request_id": "south-fish-create-01",
+  "action": "python",
+  "status": "completed",
+  "data": {
+    "result": {
+      "instances": 75,
+      "rail_posts": 49,
+      "fish": 13,
+      "supports": 13,
+      "definition_solid_count": 17,
+      "all_valid_closed": true,
+      "views": [
+        {
+          "name": "Perspective",
+          "id": "1dd48cc7-dd74-43af-9cf5-c03ea78a9a62"
+        },
+        {
+          "name": "Top",
+          "id": "dbbd5486-1628-4357-a33c-c2f58e093de9"
+        },
+        {
+          "name": "Front",
+          "id": "743ea278-fe81-4d5c-9dba-55096b8385fd"
+        },
+        {
+          "name": "Right",
+          "id": "a9a22bb2-2a3c-4688-83de-233fdc73fcb2"
+        }
+      ],
+      "active_serial": 268435458
+    }
+  }
+}

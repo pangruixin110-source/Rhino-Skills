@@ -1,0 +1,2 @@
+import Rhino,json,shutil
+R='.//artifacts/south-stairs-rebuild-20261118/';p=json.load(open(R+'rebuild-report.json'))['path'];view=R+'审阅副本.3dm';shutil.copy2(p,view);p=view;Rhino.RhinoDoc.Open(p);d=next(x for x in Rhino.RhinoDoc.OpenDocuments()if x.Path==p);r={'serial':d.RuntimeSerialNumber,'path':d.Path,'objects':len(list(d.Objects))};json.dump(r,open(R+'result-session.json','w'),ensure_ascii=False,indent=2);result=r

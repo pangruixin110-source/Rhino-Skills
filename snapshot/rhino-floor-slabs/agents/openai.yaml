@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜楼板与开洞"
+  short_description: "处理楼板轮廓、厚度、洞口和降板，保留共用板及原有连接关系"
+  default_prompt: "使用 $rhino-floor-slabs 按本次要求更新楼板、厚度或洞口，保留指定边界和受保护分区。"

@@ -1,0 +1,12 @@
+{
+  "request_id": "south-fish-perspective-01",
+  "action": "python",
+  "status": "completed",
+  "data": {
+    "result": {
+      "capture": true,
+      "selected": 75,
+      "view": "Perspective"
+    }
+  }
+}

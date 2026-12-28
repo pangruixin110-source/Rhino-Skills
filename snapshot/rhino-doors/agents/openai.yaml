@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜门与门洞"
+  short_description: "从CAD门符号识别平开、双扇和推拉门，在Rhino建立门洞计划及按需生成门平面、门扇或门套和同尺寸图块。用于门的新建、替"
+  default_prompt: "使用 $rhino-doors 按当前项目要求处理对应建筑部件，核验与其他部件的连接并保留未授权构件。"

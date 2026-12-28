@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-25",
+  "calculator_matches_delivered_window_targets": 312,
+  "dorm_fixed_size_rows_checked": 4,
+  "ground_floor_and_negative_z_checked": true,
+  "preserve_mode_checked": true,
+  "invalid_rows_rejected": 6,
+  "cli_output_no_overwrite_checked": true,
+  "model_untouched": true,
+  "native_source": "20261125 delivered qa-report.json:312 window bounds,7884 material probes,1185 sill/head probes,2918 saved objects",
+  "script_sha256": "1a9205d975c337c7eb8479551dea076608962e52eeb5231dada7effef51de8f0"
+}

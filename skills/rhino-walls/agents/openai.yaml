@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜墙体"
+  short_description: "从CAD或已有材料域建立、替换Rhino墙体，统一执行门窗洞口与门头补墙，核对真实墙厚、相邻楼板底和房间内空。用于墙体新"
+  default_prompt: "使用 $rhino-walls 按当前项目要求处理对应建筑部件，核验与其他部件的连接并保留未授权构件。"

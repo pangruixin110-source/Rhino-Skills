@@ -1,0 +1,2 @@
+import Rhino,json
+G=Rhino.Geometry;f=Rhino.FileIO.File3dm.Read('.//artifacts/south-stairs-20261118/邮件原件-只读备份.3dm');sl=[o.Geometry for o in f.Objects if o.Attributes.GetUserString('AIRole')in ['slab_finish_200','slab_structure_100']and o.Attributes.GetUserString('AIFloor')=='GF'];pts=[(129800,72000),(130500,73000),(131800,75000),(128000,71000)];result=[{'xy':p,'inside':any(g.IsPointInside(G.Point3d(p[0],p[1],-4600),.01,True)for g in sl)}for p in pts]

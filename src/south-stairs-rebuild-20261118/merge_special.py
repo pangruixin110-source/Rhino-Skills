@@ -1,0 +1,10 @@
+import Rhino,System,json,os
+G=Rhino.Geometry;R='.//artifacts/south-stairs-rebuild-20261118/';J=json.load(open(R+'rebuild-report.json'));f=Rhino.FileIO.File3dm.Read(J['path']);merged=[]
+for key in ['2301','LOCAL-3F-3','GF-EXTERIOR-GRAND']:
+ objs=[o for o in f.Objects if str(o.Attributes.ObjectId)in J['new_ids']and o.Attributes.GetUserString('StairCore')==key];assert len(objs)>1
+ oldids=[str(o.Attributes.ObjectId)for o in objs];source_rows=[r for r in J['rows']if r['new_id']in oldids];bodies=[o.Geometry.DuplicateBrep()for o in objs];attrs=objs[0].Attributes.Duplicate();new=G.Brep.CreateBooleanUnion(bodies,.01);assert new and len(new)==1,(key,len(new or[]));g=new[0];g.MergeCoplanarFaces(.01);g.Compact();assert g.IsValid and g.IsSolid and all(face.IsPlanar(.01)for face in g.Faces)
+ ov=sum(r['old_volume']for r in source_rows);nv=abs(G.VolumeMassProperties.Compute(g).Volume);assert abs(ov-nv)<max(100,ov*1e-5),(key,ov,nv)
+ attrs.ObjectId=System.Guid.NewGuid();attrs.Name=key+'-整段台阶';attrs.SetUserString('PreviousStairId',';'.join(r['old_id']for r in source_rows));attrs.SetUserString('RebuildMethod','closed-profiles / linear-extrude / caps / union-adjacent-prisms / merge-coplanar');attrs.WireDensity=-1
+ for sid in oldids:assert f.Objects.Delete(System.Guid(sid))
+ f.Objects.Add(g,attrs);nid=str(attrs.ObjectId);J['new_ids']=[x for x in J['new_ids']if x not in oldids]+[nid];J['rows']=[x for x in J['rows']if x['new_id']not in oldids]+[{'old_id':';'.join(r['old_id']for r in source_rows),'new_id':nid,'old_volume':ov,'new_volume':nv,'old_faces':sum(r['old_faces']for r in source_rows),'new_faces':g.Faces.Count,'name':attrs.Name,'core':key,'source_components':len(objs)}];merged.append({'key':key,'before':len(objs),'after':1})
+out=R+'20261118-全楼楼梯剖面拉伸重建-第2次修改.3dm';assert not os.path.exists(out);assert f.Write(out,8);J['intermediate_path']=J['path'];J['path']=out;J['solids']=len(J['new_ids']);J['special_merges']=merged;json.dump(J,open(R+'rebuild-report.json','w'),ensure_ascii=False,indent=2);result={'path':out,'new_solids':J['solids'],'special_merges':merged}

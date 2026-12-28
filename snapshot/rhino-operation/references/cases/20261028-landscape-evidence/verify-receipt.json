@@ -1,0 +1,15 @@
+{
+  "request_id": "south-fish-verify-01",
+  "action": "python",
+  "status": "completed",
+  "data": {
+    "result": {
+      "readback_instances": 75,
+      "closed_valid_definition_breps": 17,
+      "blocks": 15,
+      "no_loose_curves": true,
+      "text_layer_off": true,
+      "save_verified": true
+    }
+  }
+}

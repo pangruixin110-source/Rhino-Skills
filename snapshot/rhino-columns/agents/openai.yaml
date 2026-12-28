@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜柱体"
+  short_description: "从CAD或既有截面在Rhino生成、替换矩形圆形及异形柱，按栋别楼层控制柱底柱顶，核验轮廓、封闭和范围外构件。用于柱建模"
+  default_prompt: "使用 $rhino-columns 按当前项目要求处理对应建筑部件，核验与其他部件的连接并保留未授权构件。"

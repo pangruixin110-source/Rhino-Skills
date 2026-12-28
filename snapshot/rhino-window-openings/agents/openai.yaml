@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜窗与窗洞"
+  short_description: "按CAD或既有窗生成窗块、计算相对标高并协调墙洞与专用窗例外"
+  default_prompt: "使用 $rhino-window-openings 处理本次窗建模或标高修订，保留当前专用尺寸并与墙技能同步窗洞。"

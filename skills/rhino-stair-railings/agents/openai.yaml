@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜扶手与楼梯栏杆"
+  short_description: "沿实际梯侧和平台边扫略扶手，复用原GH参数生成并核验栏杆"
+  default_prompt: "使用 $rhino-stair-railings 按原示例及本次轨道生成扶手栏杆，同步保存Rhino与对应GH。"

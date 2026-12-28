@@ -1,0 +1,74 @@
+[
+  {
+    "floor": "B1",
+    "wall_components": 7,
+    "window_spans": 6,
+    "door_spans": 8,
+    "base": -8300,
+    "wall_top": -4620,
+    "arcs": 0
+  },
+  {
+    "floor": "GF",
+    "wall_components": 11,
+    "window_spans": 21,
+    "door_spans": 40,
+    "base": -4500,
+    "wall_top": -120,
+    "arcs": 8
+  },
+  {
+    "floor": "1F",
+    "wall_components": 16,
+    "window_spans": 73,
+    "door_spans": 69,
+    "base": 0,
+    "wall_top": 4680,
+    "arcs": 0
+  },
+  {
+    "floor": "2F",
+    "wall_components": 21,
+    "window_spans": 48,
+    "door_spans": 20,
+    "base": 4800,
+    "wall_top": 8480,
+    "arcs": 40
+  },
+  {
+    "floor": "3F",
+    "wall_components": 28,
+    "window_spans": 39,
+    "door_spans": 14,
+    "base": 8600,
+    "wall_top": 12280,
+    "arcs": 40
+  },
+  {
+    "floor": "4F",
+    "wall_components": 29,
+    "window_spans": 48,
+    "door_spans": 16,
+    "base": 12400,
+    "wall_top": 16080,
+    "arcs": 40
+  },
+  {
+    "floor": "5F",
+    "wall_components": 23,
+    "window_spans": 44,
+    "door_spans": 22,
+    "base": 16200,
+    "wall_top": 19880,
+    "arcs": 8
+  },
+  {
+    "floor": "6F",
+    "wall_components": 16,
+    "window_spans": 33,
+    "door_spans": 14,
+    "base": 20000,
+    "wall_top": 23200,
+    "arcs": 4
+  }
+]

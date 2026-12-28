@@ -1,0 +1,98 @@
+[
+  {
+    "floor": "B1",
+    "wall_components": 6,
+    "door_spans": 8,
+    "window_regions": 4,
+    "window_spans": 6,
+    "walls_m2": 133.3679116198561,
+    "window_m2": 12.721435600000001,
+    "rejected_doors": 2,
+    "wall_arcs": 0,
+    "closures": 150
+  },
+  {
+    "floor": "GF",
+    "wall_components": 11,
+    "door_spans": 40,
+    "window_regions": 21,
+    "window_spans": 21,
+    "walls_m2": 257.5390064911204,
+    "window_m2": 22.449334105718123,
+    "rejected_doors": 7,
+    "wall_arcs": 8,
+    "closures": 558
+  },
+  {
+    "floor": "1F",
+    "wall_components": 16,
+    "door_spans": 69,
+    "window_regions": 72,
+    "window_spans": 73,
+    "walls_m2": 199.8071593022679,
+    "window_m2": 53.668232838864995,
+    "rejected_doors": 6,
+    "wall_arcs": 0,
+    "closures": 1092
+  },
+  {
+    "floor": "2F",
+    "wall_components": 21,
+    "door_spans": 20,
+    "window_regions": 48,
+    "window_spans": 48,
+    "walls_m2": 111.64482299271299,
+    "window_m2": 46.28748023757804,
+    "rejected_doors": 3,
+    "wall_arcs": 40,
+    "closures": 2337
+  },
+  {
+    "floor": "3F",
+    "wall_components": 28,
+    "door_spans": 14,
+    "window_regions": 38,
+    "window_spans": 39,
+    "walls_m2": 94.47546727414849,
+    "window_m2": 47.11625012100553,
+    "rejected_doors": 2,
+    "wall_arcs": 40,
+    "closures": 3903
+  },
+  {
+    "floor": "4F",
+    "wall_components": 29,
+    "door_spans": 16,
+    "window_regions": 47,
+    "window_spans": 48,
+    "walls_m2": 103.41882759253205,
+    "window_m2": 48.108081862801555,
+    "rejected_doors": 2,
+    "wall_arcs": 40,
+    "closures": 3904
+  },
+  {
+    "floor": "5F",
+    "wall_components": 23,
+    "door_spans": 22,
+    "window_regions": 44,
+    "window_spans": 44,
+    "walls_m2": 84.53652312925456,
+    "window_m2": 37.760396662774944,
+    "rejected_doors": 2,
+    "wall_arcs": 8,
+    "closures": 2848
+  },
+  {
+    "floor": "6F",
+    "wall_components": 16,
+    "door_spans": 14,
+    "window_regions": 33,
+    "window_spans": 33,
+    "walls_m2": 64.73466808116994,
+    "window_m2": 19.340422800000002,
+    "rejected_doors": 0,
+    "wall_arcs": 4,
+    "closures": 2092
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino 9 操作与自动化"
+  short_description: "Rhino 9 命令、RhinoCode 与 Grasshopper 自动化"
+  default_prompt: "使用 $rhino9-official-guide 在 Rhino 9 完成操作并核验结果。"

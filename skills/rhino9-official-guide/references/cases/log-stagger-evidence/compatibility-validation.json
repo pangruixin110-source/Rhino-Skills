@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "format": "gh",
+      "opened_and_solved": true,
+      "count": 12637,
+      "restored_count": 12637,
+      "errors": []
+    },
+    {
+      "format": "ghx",
+      "opened_and_solved": true,
+      "count": 12637,
+      "restored_count": 12637,
+      "errors": []
+    }
+  ],
+  "min_radius_slider_test_5_6_5": true,
+  "x_projection_slider_test_86_100_86": true,
+  "same_column_odd_row_slider_test_168_180_168": true
+}

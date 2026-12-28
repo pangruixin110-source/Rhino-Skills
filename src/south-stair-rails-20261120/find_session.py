@@ -1,0 +1,2 @@
+import Rhino,json,unicodedata
+R='.//artifacts/south-stair-rails-20261120/';J=json.load(open(R+'build-report.json'));d=next(d for d in Rhino.RhinoDoc.OpenDocuments()if unicodedata.normalize('NFC',d.Path or'')==unicodedata.normalize('NFC',J['full']));r={'serial':d.RuntimeSerialNumber,'path':d.Path,'objects':len(list(d.Objects))};json.dump(r,open(R+'result-session.json','w'),ensure_ascii=False,indent=2);result=r

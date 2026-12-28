@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜宿舍组合流程"
+  short_description: "统一宿舍独立标高与标准层复制，协调各部件并保护教学楼与用户模型"
+  default_prompt: "使用 $rhino-dormitory-modeling 统筹宿舍标准层更新，调用对应部件技能并保留教学楼及保护对象。"

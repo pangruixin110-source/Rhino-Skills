@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜吊顶与格栅"
+  short_description: "根据CAD或SKP平面在Rhino生成吊顶、铝方通格栅与收边，区分净距和中心距、保留孔洞并处理旋转裁切。用于吊顶和格栅的"
+  default_prompt: "使用 $rhino-ceilings 按当前项目要求处理对应建筑部件，核验与其他部件的连接并保留未授权构件。"

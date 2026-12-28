@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜疏散楼梯与景观台阶"
+  short_description: "区分疏散楼梯和景观台阶，按CAD生成填实或开放构造，核级数、平台及必要楼板开洞。"
+  default_prompt: "使用 $rhino-stairs 按当前项目要求处理对应建筑部件，核验与其他部件的连接并保留未授权构件。"

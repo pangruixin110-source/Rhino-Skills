@@ -1,0 +1,1464 @@
+{
+  "M01": {
+    "original_sha256": "fbcbcd321ddc27ede4adaf0607a5e03e9b7188ea729560314260c763534af436",
+    "public_3dm_sha256": "87136861d91cc257e1950437987ab89a3922253d0c78b0ebcf3a2eb94c41fbd2",
+    "file_objects": 10644,
+    "layers": 92,
+    "blocks": 120,
+    "types": {
+      "Brep": 3314,
+      "InstanceReferenceGeometry": 3965,
+      "Extrusion": 3320,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23
+    }
+  },
+  "M02": {
+    "original_sha256": "2d463e88958584d5b2cce412fc0850c26673ed9ea672f3ff42177e32a425160e",
+    "public_3dm_sha256": "c73c17f6aa9162ccfd61643db7f24226150edb474f6b0c748a09b87ad09b8c7c",
+    "file_objects": 18932,
+    "layers": 104,
+    "blocks": 197,
+    "types": {
+      "Point": 106,
+      "TextEntity": 332,
+      "InstanceReferenceGeometry": 562,
+      "LineCurve": 9222,
+      "Brep": 282,
+      "ArcCurve": 3525,
+      "PolylineCurve": 2931,
+      "Mesh": 8,
+      "Hatch": 303,
+      "PolyCurve": 695,
+      "LinearDimension": 26,
+      "NurbsCurve": 936,
+      "AngularDimension": 4
+    }
+  },
+  "M03": {
+    "original_sha256": "8fc4b5c1310b80884c0b992276ad80ec0f2020ff3298b4075a6e067edf78124f",
+    "public_3dm_sha256": "022a1ecbbc1cc66c0e8393a6745f8ac5ffaee0fc62e8a34adbf26b1aff309ab7",
+    "file_objects": 18932,
+    "layers": 106,
+    "blocks": 197,
+    "types": {
+      "Point": 106,
+      "TextEntity": 332,
+      "InstanceReferenceGeometry": 562,
+      "LineCurve": 9222,
+      "Brep": 282,
+      "ArcCurve": 3525,
+      "PolylineCurve": 2931,
+      "Mesh": 8,
+      "Hatch": 303,
+      "PolyCurve": 695,
+      "LinearDimension": 26,
+      "NurbsCurve": 936,
+      "AngularDimension": 4
+    }
+  },
+  "M04": {
+    "original_sha256": "662c1e0fb2be8942d4add45e0c3a3d2d2320974b8cf88720941107f6d1c67c4f",
+    "public_3dm_sha256": "817c2ebefc2fbe12183185569c84480e09d0a25d5884d8220d439bf6846252d9",
+    "file_objects": 20601,
+    "layers": 93,
+    "blocks": 151,
+    "types": {
+      "TextEntity": 457,
+      "ArcCurve": 3214,
+      "Point": 70,
+      "InstanceReferenceGeometry": 524,
+      "LineCurve": 10421,
+      "Brep": 415,
+      "Hatch": 389,
+      "PolylineCurve": 3405,
+      "PolyCurve": 750,
+      "LinearDimension": 20,
+      "NurbsCurve": 936
+    }
+  },
+  "M05": {
+    "original_sha256": "4ee7bcdfd8d0a3e59bf8ea1167cb9acc3726fe3eb9c8c47828ff8b2c9c66cb3e",
+    "public_3dm_sha256": "aca1b66069f1fd7f96538214feeaf7cfa061e2a0584ca535d16f1932a5c53acf",
+    "file_objects": 20601,
+    "layers": 93,
+    "blocks": 151,
+    "types": {
+      "TextEntity": 457,
+      "ArcCurve": 3214,
+      "Point": 70,
+      "InstanceReferenceGeometry": 524,
+      "LineCurve": 10421,
+      "Brep": 415,
+      "Hatch": 389,
+      "PolylineCurve": 3405,
+      "PolyCurve": 750,
+      "LinearDimension": 20,
+      "NurbsCurve": 936
+    }
+  },
+  "M06": {
+    "original_sha256": "8cbe0aecf13bdc10307ef709bf6a23602263b01f759f2caaae139742005da56e",
+    "public_3dm_sha256": "132df4b4dcae008f90b98daca3ae8ec597ab101816bc332e7fd4630a3f1e4705",
+    "file_objects": 92,
+    "layers": 11,
+    "blocks": 15,
+    "types": {
+      "Brep": 17,
+      "InstanceReferenceGeometry": 75
+    }
+  },
+  "M07": {
+    "original_sha256": "4aed3b26b5180f15858aaef0e2ddbb89bfd04579627c208f6c269eb62d73479e",
+    "public_3dm_sha256": "1585a65d194f9f713647afac19ebb3cc1e24d64f9e759a4eccf9fb131eb1c716",
+    "file_objects": 3546,
+    "layers": 11,
+    "blocks": 0,
+    "types": {
+      "Mesh": 1,
+      "Brep": 3539,
+      "PolylineCurve": 6
+    }
+  },
+  "M08": {
+    "original_sha256": "2845429cf30aabc6c39cfd41acb53ed9bbab46d8fbe2514d3ce7c5b79dabdd0e",
+    "public_3dm_sha256": "0117340c8031d277451d68623ad82e2223085fb04134f62a52a9a932dee50e3f",
+    "file_objects": 148623,
+    "layers": 176,
+    "blocks": 461,
+    "types": {
+      "TextEntity": 1629,
+      "ArcCurve": 19043,
+      "Point": 624,
+      "InstanceReferenceGeometry": 1590,
+      "LineCurve": 69285,
+      "Brep": 2362,
+      "PolylineCurve": 21879,
+      "PolyCurve": 3288,
+      "Hatch": 1506,
+      "NurbsCurve": 27238,
+      "LinearDimension": 179
+    }
+  },
+  "M09": {
+    "original_sha256": "aa6cc3b0bc0dd862bd9003c45ad447c40e99de0ed467a2ff311241b9823d2539",
+    "public_3dm_sha256": "7b4222c0395721b96e5f08bba6013b9146941549a6f6378eb45a30ea1773ab2a",
+    "file_objects": 117242,
+    "layers": 125,
+    "blocks": 425,
+    "types": {
+      "Brep": 1318,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 1509,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M10": {
+    "original_sha256": "46ea7a070886c9797febf59c7991d97106f7ae8aa9b0d271812b0c2c124e6bf7",
+    "public_3dm_sha256": "79c6ca448a03285d8f2ab2660bb127ef0e788255316e6e6dd2d3d00729a9778e",
+    "file_objects": 117530,
+    "layers": 125,
+    "blocks": 429,
+    "types": {
+      "Brep": 1472,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 1643,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M11": {
+    "original_sha256": "2798faf68d5e5a5e3c1e0b054b4863eec66e33fe5c2927d73a002ca825556805",
+    "public_3dm_sha256": "8a8114c360acd70df128689beef614220b93a9e0b36e4803a22adfb0296a552d",
+    "file_objects": 117530,
+    "layers": 125,
+    "blocks": 429,
+    "types": {
+      "Brep": 1472,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 1643,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M12": {
+    "original_sha256": "b2cca2d2bbed40de30d9e316bd7979da71b5e6e3a2a532d9f59a46f9cf5f618d",
+    "public_3dm_sha256": "b5d0a8684ab414726727a4c2e81612825f08eda69e8d221e89692b727e496a27",
+    "file_objects": 117616,
+    "layers": 125,
+    "blocks": 429,
+    "types": {
+      "Brep": 1558,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 1643,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M13": {
+    "original_sha256": "dd14e7203dcc1001d7960ab86ee24723b2c3d2b67d90c59064b6599f3e0d6a21",
+    "public_3dm_sha256": "59ff02faa4570c45ea50ed753cde65ff89a035d78738069e5b2582d64235a0af",
+    "file_objects": 2616,
+    "layers": 15,
+    "blocks": 0,
+    "types": {
+      "NurbsCurve": 143,
+      "PolyCurve": 16,
+      "Brep": 2454,
+      "PolylineCurve": 3
+    }
+  },
+  "M14": {
+    "original_sha256": "2d556cf337c88752d9ede9add20227be8a009c71582a6021b6642e6a6d6070ff",
+    "public_3dm_sha256": "3f398dd7550347ba9a1ac69ff96a6ef8cc4f2bafcc11cab57aff4e0f1b794b3d",
+    "file_objects": 2616,
+    "layers": 15,
+    "blocks": 0,
+    "types": {
+      "NurbsCurve": 143,
+      "PolyCurve": 16,
+      "Brep": 2454,
+      "PolylineCurve": 3
+    }
+  },
+  "M15": {
+    "original_sha256": "c3a5abf3ecdb164e3fafa674d82a45ae096ab4fafef8680501142e5f960a85f3",
+    "public_3dm_sha256": "b239aef25d3865a1395301b5c509a84ff215cb6a2a2c0c890acaa01c0ef14af1",
+    "file_objects": 1173,
+    "layers": 9,
+    "blocks": 0,
+    "types": {
+      "PolylineCurve": 1,
+      "Brep": 1172
+    }
+  },
+  "M16": {
+    "original_sha256": "5bc1899bfa6508584f38c4204a41d656bd8603f4d36e11c4c7190cd5416b7862",
+    "public_3dm_sha256": "b693c281d6098af246448d4b3dee313dfd9461e25283ee11f625ca47919916d7",
+    "file_objects": 1334,
+    "layers": 1,
+    "blocks": 0,
+    "types": {
+      "Mesh": 1334
+    }
+  },
+  "M17": {
+    "original_sha256": "8cf91d377df53c8bb28b7d17c24054d89d7835044385c8a0ee8adfa1fbe8ca6c",
+    "public_3dm_sha256": "1706eeba9172b161f0c1747668c279dda4d58935aae5668747b3e149859ef4e8",
+    "file_objects": 1334,
+    "layers": 1,
+    "blocks": 0,
+    "types": {
+      "Mesh": 1334
+    }
+  },
+  "M18": {
+    "original_sha256": "8c1aff60054ae69af38ce3f07178d7592469c1c0fec8263f8ca17ef5ca1fca16",
+    "public_3dm_sha256": "6fb7e87464b7da57f72f3b9292ea426c82f272e34b38687675302dc328cbc3a9",
+    "file_objects": 1340,
+    "layers": 10,
+    "blocks": 0,
+    "types": {
+      "LineCurve": 4,
+      "PolylineCurve": 1,
+      "Brep": 1335
+    }
+  },
+  "M19": {
+    "original_sha256": "34f24aa3833bea66cb0aafe0c95ed6cb7ae9923528e77c33a9f80a1f6fe414fe",
+    "public_3dm_sha256": "230e53024b5f969323115be297af365144b4fbcb6503e6bed4d33887e370fa91",
+    "file_objects": 34507,
+    "layers": 13,
+    "blocks": 2846,
+    "types": {
+      "Mesh": 2846,
+      "InstanceReferenceGeometry": 31661
+    }
+  },
+  "M20": {
+    "original_sha256": "41354a0a46bfbd2bbada0bfd8e0c4bdcf2cc47b78f023bb25f1e5af682092683",
+    "public_3dm_sha256": "9b055da0472ab7ad91ef437282bbd321b8e6d5d6bf4d6007e1acadc0d269951e",
+    "file_objects": 119606,
+    "layers": 176,
+    "blocks": 779,
+    "types": {
+      "Mesh": 37,
+      "Brep": 1871,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 3283,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M21": {
+    "original_sha256": "e18f96cf1cb3e860dd88794f947bc7729c9c862058084b20d9a78569bf643c44",
+    "public_3dm_sha256": "510fe22b4272fd16adc8a0929ab07327d1963d05f0bf623da3d68973ffb6429f",
+    "file_objects": 120067,
+    "layers": 190,
+    "blocks": 779,
+    "types": {
+      "Mesh": 56,
+      "Brep": 3204,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 2392,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M22": {
+    "original_sha256": "600aceb538f8f82f59d8c5294c9fe21a140b41ef4347024425e3492126a2cf60",
+    "public_3dm_sha256": "b0f0b143dbfb9667ac153861cbb2bb682a9d2fdc1462282f7da80081c46bdda6",
+    "file_objects": 117695,
+    "layers": 76,
+    "blocks": 476,
+    "types": {
+      "Brep": 1634,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 1646,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M23": {
+    "original_sha256": "e9be19347c8cc82b9723043affdb90a23e947f7e24d80c9e2b7b1e391eaa702e",
+    "public_3dm_sha256": "42dc3b4156f085ab36fc686276496b29bec5f8ce07253229e8279a5ad5ae7765",
+    "file_objects": 120139,
+    "layers": 190,
+    "blocks": 808,
+    "types": {
+      "Brep": 3271,
+      "Mesh": 56,
+      "TextEntity": 435,
+      "ArcCurve": 13977,
+      "Point": 308,
+      "InstanceReferenceGeometry": 2397,
+      "LineCurve": 52774,
+      "PolylineCurve": 16794,
+      "Hatch": 1329,
+      "PolyCurve": 1754,
+      "NurbsCurve": 27028,
+      "LinearDimension": 16
+    }
+  },
+  "M24": {
+    "original_sha256": "8c05ad1cd2d43fa4c627322940e4d2991937e07f71a595ed583d39065d7ea3dd",
+    "public_3dm_sha256": "49f9484071b413d73f68c1521072af7b9b2afe8fc764b0ad0821629821b8f808",
+    "file_objects": 2566,
+    "layers": 21,
+    "blocks": 120,
+    "types": {
+      "Brep": 1692,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1
+    }
+  },
+  "M25": {
+    "original_sha256": "17e6fff9caffc088f976d174e322547f150570b47a5d1559a6448e45979e2aff",
+    "public_3dm_sha256": "006641c036b5c8a50a7c929c22653c350f6368db37526aba1a3238eae80ff108",
+    "file_objects": 2715,
+    "layers": 21,
+    "blocks": 120,
+    "types": {
+      "Brep": 1841,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1
+    }
+  },
+  "M26": {
+    "original_sha256": "acd75f0ff2e20fdce18c2202bab7a4537b1387720434947d94ae9c64b64867a6",
+    "public_3dm_sha256": "71bc2314472ff66928ec1e35d89c0bc3efe2ccdd37525d8855131634875a7473",
+    "file_objects": 2747,
+    "layers": 21,
+    "blocks": 120,
+    "types": {
+      "Brep": 1873,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1
+    }
+  },
+  "M27": {
+    "original_sha256": "4b155af2f5b328376ecaee9005908a2b856fcc0c23d10f40f232e055a2240835",
+    "public_3dm_sha256": "bcae14cfa986248154b004ef2b1d79354a14eb4799d6e7458c3f54e9c7fcd5e8",
+    "file_objects": 2715,
+    "layers": 21,
+    "blocks": 120,
+    "types": {
+      "Brep": 1841,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1
+    }
+  },
+  "M28": {
+    "original_sha256": "f3bad9a89d87161139a939f76aadfd5a7edd1c19d9715e358e681c43834971f7",
+    "public_3dm_sha256": "65f4f17289e0fccf028ddac83918fdf2476d1e1704c7489c49d8d77f05c085d8",
+    "file_objects": 3078,
+    "layers": 23,
+    "blocks": 120,
+    "types": {
+      "Brep": 1964,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1,
+      "PolylineCurve": 120,
+      "Mesh": 120
+    }
+  },
+  "M29": {
+    "original_sha256": "12ad2632d0eb78f234a23f6ac7306d17f310ab68dc5d6429b9003fd0d427da46",
+    "public_3dm_sha256": "853d13fa5b0e15784e1dfca41b83d700e4671d1b970b3b2113a64ae9953def91",
+    "file_objects": 3075,
+    "layers": 23,
+    "blocks": 120,
+    "types": {
+      "Brep": 1961,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1,
+      "PolylineCurve": 120,
+      "Mesh": 120
+    }
+  },
+  "M30": {
+    "original_sha256": "c1963f628e61d73bca20f24177ce85c6b285a1a472b6ce4cf860a744dff8e371",
+    "public_3dm_sha256": "df5c0515c1397906aa6e863e9c536c745c44ceb97e0f3ee4f0ff139af0d7acd9",
+    "file_objects": 3059,
+    "layers": 23,
+    "blocks": 120,
+    "types": {
+      "Brep": 1945,
+      "InstanceReferenceGeometry": 873,
+      "Extrusion": 1,
+      "PolylineCurve": 120,
+      "Mesh": 120
+    }
+  },
+  "M31": {
+    "original_sha256": "168b8387e7a1cdb11ca02cd1d6197e01075a44e23c115406c6fad5ed83b0304f",
+    "public_3dm_sha256": "f00bfdd838cffa9df245cc41060af1b6a5e07272b054fea5df1169547810b020",
+    "file_objects": 363,
+    "layers": 3,
+    "blocks": 0,
+    "types": {
+      "Brep": 123,
+      "PolylineCurve": 120,
+      "Mesh": 120
+    }
+  },
+  "M32": {
+    "original_sha256": "7cdfab7de6e0ba72fb3969f072773839962c5cdd57e0022045733200d7c7866f",
+    "public_3dm_sha256": "7a4fe870f3f160c874c7770de98e4d847a114f11ce597125d2cf860d1f4e9b1b",
+    "file_objects": 360,
+    "layers": 3,
+    "blocks": 0,
+    "types": {
+      "Brep": 120,
+      "PolylineCurve": 120,
+      "Mesh": 120
+    }
+  },
+  "M33": {
+    "original_sha256": "a8680402694524d294e76ff272ebeb3a07e46538dd43adf9a617ca21c4ba2270",
+    "public_3dm_sha256": "405108fe409e2927a3b4bc6477493add053a1b3177ff1dd3b1839dbfd6315018",
+    "file_objects": 3004,
+    "layers": 34,
+    "blocks": 120,
+    "types": {
+      "Brep": 2003,
+      "InstanceReferenceGeometry": 736,
+      "Extrusion": 1,
+      "PolylineCurve": 132,
+      "Mesh": 132
+    }
+  },
+  "M34": {
+    "original_sha256": "6e20ec330c51e2c01cb44eaa7cc555362b6027db8e866faa9a6d8ec959ebfba7",
+    "public_3dm_sha256": "1ac7322db4d4776859c2d1f463b253c01c28b79de9d9bb218ec38885f3ed7c4c",
+    "file_objects": 2932,
+    "layers": 23,
+    "blocks": 120,
+    "types": {
+      "Brep": 1931,
+      "InstanceReferenceGeometry": 736,
+      "Extrusion": 1,
+      "PolylineCurve": 132,
+      "Mesh": 132
+    }
+  },
+  "M35": {
+    "original_sha256": "255042f160e63385a629d3d79c320f0e4c502a7d0e0262cd463e309a5b1ba522",
+    "public_3dm_sha256": "11488e16c12d99c4860797ccd05065c321cba2d83f849f39c02bb206594c8b6b",
+    "file_objects": 4936,
+    "layers": 34,
+    "blocks": 195,
+    "types": {
+      "Brep": 1920,
+      "InstanceReferenceGeometry": 2745,
+      "Extrusion": 1,
+      "PolylineCurve": 135,
+      "Mesh": 135
+    }
+  },
+  "M36": {
+    "original_sha256": "4a4c2f9819c835306bfba81bf86d1d4db9ca53964133a9f441dbe6aab4cebe93",
+    "public_3dm_sha256": "f7316007c81dac6880bdb6af07a3c5b536dbe66b46529ffcc192bed6400e7247",
+    "file_objects": 2918,
+    "layers": 34,
+    "blocks": 120,
+    "types": {
+      "Brep": 1917,
+      "InstanceReferenceGeometry": 736,
+      "Extrusion": 1,
+      "PolylineCurve": 132,
+      "Mesh": 132
+    }
+  },
+  "M37": {
+    "original_sha256": "bc35c44dbafe4b05e0a0e2f389a95f9f50e6d817b805d431365cbe6c8301da6f",
+    "public_3dm_sha256": "ecd12c7612c951cc34a68a8188889caf7b44b82b2446beeb043ee508223cff61",
+    "file_objects": 5868,
+    "layers": 46,
+    "blocks": 224,
+    "types": {
+      "Brep": 2060,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 28,
+      "LineCurve": 2
+    }
+  },
+  "M38": {
+    "original_sha256": "bc35c44dbafe4b05e0a0e2f389a95f9f50e6d817b805d431365cbe6c8301da6f",
+    "public_3dm_sha256": "ecd12c7612c951cc34a68a8188889caf7b44b82b2446beeb043ee508223cff61",
+    "file_objects": 5868,
+    "layers": 46,
+    "blocks": 224,
+    "types": {
+      "Brep": 2060,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 28,
+      "LineCurve": 2
+    }
+  },
+  "M39": {
+    "original_sha256": "6f9bf9c457ec6386ef6d337e7c1765f1d6a0aca299987a971fed086f8000daf3",
+    "public_3dm_sha256": "614c3df0eac34371abed2b49e0b4223a24a1675ca35414b59c57f04fdd807c85",
+    "file_objects": 5010,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 1924,
+      "InstanceReferenceGeometry": 2817,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M40": {
+    "original_sha256": "6f9bf9c457ec6386ef6d337e7c1765f1d6a0aca299987a971fed086f8000daf3",
+    "public_3dm_sha256": "614c3df0eac34371abed2b49e0b4223a24a1675ca35414b59c57f04fdd807c85",
+    "file_objects": 5010,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 1924,
+      "InstanceReferenceGeometry": 2817,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M41": {
+    "original_sha256": "17f44b0401a5782b6afccf23d6f9c84808294986aa096aa9c7e519059fbb9be1",
+    "public_3dm_sha256": "ec89f746d1e684c5d61733660b43bedbe59972959a7597de4a8ab8be317ce9dd",
+    "file_objects": 17,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 7,
+      "PolylineCurve": 5,
+      "Mesh": 5
+    }
+  },
+  "M42": {
+    "original_sha256": "749173a3422c8bf4f83fda208d96c0ff1e67ee0e8b7d1c33e0809c0301aaa769",
+    "public_3dm_sha256": "16cc8f6ef968f9aa55962dc72714b088a387538b7ef919a661c6c5eaab07f6cc",
+    "file_objects": 5010,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 1924,
+      "InstanceReferenceGeometry": 2817,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M43": {
+    "original_sha256": "17f44b0401a5782b6afccf23d6f9c84808294986aa096aa9c7e519059fbb9be1",
+    "public_3dm_sha256": "ec89f746d1e684c5d61733660b43bedbe59972959a7597de4a8ab8be317ce9dd",
+    "file_objects": 17,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 7,
+      "PolylineCurve": 5,
+      "Mesh": 5
+    }
+  },
+  "M44": {
+    "original_sha256": "749173a3422c8bf4f83fda208d96c0ff1e67ee0e8b7d1c33e0809c0301aaa769",
+    "public_3dm_sha256": "16cc8f6ef968f9aa55962dc72714b088a387538b7ef919a661c6c5eaab07f6cc",
+    "file_objects": 5010,
+    "layers": 39,
+    "blocks": 200,
+    "types": {
+      "Brep": 1924,
+      "InstanceReferenceGeometry": 2817,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M45": {
+    "original_sha256": "7c35b113b859aa137327776edc40785a1e889fc572bc70251bbaa80e89cee51f",
+    "public_3dm_sha256": "a406fb11812e381be2a5f923d89ba368b408c584b07fc942fe0e9bbb49388a19",
+    "file_objects": 27,
+    "layers": 39,
+    "blocks": 195,
+    "types": {
+      "Brep": 11,
+      "PolylineCurve": 8,
+      "Mesh": 8
+    }
+  },
+  "M46": {
+    "original_sha256": "97f4412bc26cbae900a9aa632a1439b9c3647bda770913e9dabf932ed8b852e7",
+    "public_3dm_sha256": "6fa23795a5e1c4eb6b894f675777709264ea084523e0d938ae069943e0efb567",
+    "file_objects": 4932,
+    "layers": 39,
+    "blocks": 195,
+    "types": {
+      "Brep": 1918,
+      "InstanceReferenceGeometry": 2745,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M47": {
+    "original_sha256": "7c35b113b859aa137327776edc40785a1e889fc572bc70251bbaa80e89cee51f",
+    "public_3dm_sha256": "a406fb11812e381be2a5f923d89ba368b408c584b07fc942fe0e9bbb49388a19",
+    "file_objects": 27,
+    "layers": 39,
+    "blocks": 195,
+    "types": {
+      "Brep": 11,
+      "PolylineCurve": 8,
+      "Mesh": 8
+    }
+  },
+  "M48": {
+    "original_sha256": "97f4412bc26cbae900a9aa632a1439b9c3647bda770913e9dabf932ed8b852e7",
+    "public_3dm_sha256": "6fa23795a5e1c4eb6b894f675777709264ea084523e0d938ae069943e0efb567",
+    "file_objects": 4932,
+    "layers": 39,
+    "blocks": 195,
+    "types": {
+      "Brep": 1918,
+      "InstanceReferenceGeometry": 2745,
+      "Extrusion": 1,
+      "PolylineCurve": 134,
+      "Mesh": 134
+    }
+  },
+  "M49": {
+    "original_sha256": "57b993a4d1b5b5c20f6a13a108be47fc99a168d18d48b67fc3d3bdecbd1f0f41",
+    "public_3dm_sha256": "af0097c060f36a02d47eb6be632a039f26f5553cb805c5656ecae3b0c6358a31",
+    "file_objects": 5982,
+    "layers": 52,
+    "blocks": 224,
+    "types": {
+      "Brep": 2150,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 40,
+      "LineCurve": 2,
+      "PolylineCurve": 12
+    }
+  },
+  "M50": {
+    "original_sha256": "8d0d6a743f020e664ecd9c989427a07b75db414962945ef53fc9475158c474a4",
+    "public_3dm_sha256": "5894bc7a79f9d398d9960f8e068a4ebd916579e04c93f813d02d9036c069b922",
+    "file_objects": 6058,
+    "layers": 57,
+    "blocks": 224,
+    "types": {
+      "Brep": 2208,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M51": {
+    "original_sha256": "4b727afec64f36247ebc1284d39edf4972b0b645cc6dbc054d269b524845e268",
+    "public_3dm_sha256": "55899038cf6f0f03b26bda449f01be2642ca7b818da57c6610537cbd5305a347",
+    "file_objects": 5982,
+    "layers": 54,
+    "blocks": 224,
+    "types": {
+      "Brep": 2150,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 40,
+      "LineCurve": 2,
+      "PolylineCurve": 12
+    }
+  },
+  "M52": {
+    "original_sha256": "b9124942edd78489e6f699ea9069e57100eb21f7014c36c840ab3a7694a556c2",
+    "public_3dm_sha256": "be0fc54bece833eea2dc9c6b2a99480453fb3cec2ddb6f78048c135906c77133",
+    "file_objects": 6059,
+    "layers": 57,
+    "blocks": 224,
+    "types": {
+      "Brep": 2209,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 4,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M53": {
+    "original_sha256": "7c330d19d49fc4a28fa6265c01efc686fa1935087efbce48e09b641c3998c0a6",
+    "public_3dm_sha256": "c7e5a73120318f8c11b47602a9ed45c8bca95c94c3da13130c48d5645aae8a32",
+    "file_objects": 54,
+    "layers": 9,
+    "blocks": 0,
+    "types": {
+      "Brep": 50,
+      "PolyCurve": 1,
+      "PolylineCurve": 1,
+      "Mesh": 2
+    }
+  },
+  "M54": {
+    "original_sha256": "9ed2cada853756c68e38306a92c425a5b8e13d41c3421385075757c3fd626392",
+    "public_3dm_sha256": "d203b0b61d7424b900513297df873ae8e06d42cc3d9cee889fa2ee64e134b680",
+    "file_objects": 6168,
+    "layers": 57,
+    "blocks": 310,
+    "types": {
+      "Brep": 1304,
+      "InstanceReferenceGeometry": 3787,
+      "Extrusion": 1005,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M55": {
+    "original_sha256": "1a7cc544383da1f5679f156c480db6543370b5f0cc411c513e16ad407778d65d",
+    "public_3dm_sha256": "4fef5f8a462fd87cab047f197ff4a238bc51013e462c52d055f4b1752f6e0e38",
+    "file_objects": 6168,
+    "layers": 57,
+    "blocks": 310,
+    "types": {
+      "Brep": 1304,
+      "InstanceReferenceGeometry": 3787,
+      "Extrusion": 1005,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M56": {
+    "original_sha256": "a93e9c3a1943015d4fed448042ff6e545d4349195dc8907e67c7b82681405883",
+    "public_3dm_sha256": "447c311b7f7873334a15ef77dfbbcc26294ae4899d3bf473d2ac595b1ec2d3b7",
+    "file_objects": 30,
+    "layers": 5,
+    "blocks": 5,
+    "types": {
+      "Brep": 7,
+      "InstanceReferenceGeometry": 23
+    }
+  },
+  "M57": {
+    "original_sha256": "491be8b3c7b7e42f80f45ec51123af245cdc0b0cc32dd10392a7fb55e759d2c4",
+    "public_3dm_sha256": "14d9aa40b1e3b6dda83a440b0916cd1b837e9314b16d75eca79ab7d3f09c2b05",
+    "file_objects": 6059,
+    "layers": 57,
+    "blocks": 224,
+    "types": {
+      "Brep": 1206,
+      "InstanceReferenceGeometry": 3774,
+      "Extrusion": 1007,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M58": {
+    "original_sha256": "b0d6b1d3537ff8c3db0345edb469d3e5d9614928eee1bcc9a10c32ee70915c78",
+    "public_3dm_sha256": "9979a4e7a112e5b5a2c336c380eff6b1348c21f670374e07aa4b642fdc4d3d79",
+    "file_objects": 7536,
+    "layers": 76,
+    "blocks": 118,
+    "types": {
+      "Brep": 3037,
+      "InstanceReferenceGeometry": 3807,
+      "Extrusion": 645,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M59": {
+    "original_sha256": "140ade7843401f56022a72328a5fb8c43fab3e58cca46fc863d0328d7bc0adcf",
+    "public_3dm_sha256": "fa38a20f93957f7b45d823d4969d9d4d66d773104f833a9a2ea35dba6a0bd48c",
+    "file_objects": 7473,
+    "layers": 78,
+    "blocks": 119,
+    "types": {
+      "Brep": 2938,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 645,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M60": {
+    "original_sha256": "1102f43b4030bee7fc39dc6f0494fdc5d24386c80c1eddb7269e0accd031dfba",
+    "public_3dm_sha256": "f67f5f6f78f060b1b641edb565a466a7cee088f98426176b12a570477c79f5ce",
+    "file_objects": 7471,
+    "layers": 78,
+    "blocks": 119,
+    "types": {
+      "Brep": 2938,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 643,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M61": {
+    "original_sha256": "8c027789056e678ddae809511a7005b176bc071b7ba44b590ee51365b63ac8ab",
+    "public_3dm_sha256": "b98381475b75495cd7410cfff0a4cf91667f4a8406f17bf0df49653560ef8bd1",
+    "file_objects": 1460,
+    "layers": 7,
+    "blocks": 0,
+    "types": {
+      "Brep": 21,
+      "Extrusion": 1421,
+      "PolylineCurve": 18
+    }
+  },
+  "M62": {
+    "original_sha256": "47ce8fb8b8ea390f3742a0250806be2bb46f78970f03f297830aa84099681017",
+    "public_3dm_sha256": "ae3857352e290b6596ab0385ab0b8c7d1d9c7539377f11afe0c766b771089bab",
+    "file_objects": 8913,
+    "layers": 83,
+    "blocks": 119,
+    "types": {
+      "Brep": 2959,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 2064,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M63": {
+    "original_sha256": "bc506ab0747d89c85c07eafc220af81d61797916fd5e586bc3433340643ff455",
+    "public_3dm_sha256": "b6c185f5f73f1269b1147625a8965889b2d824fe0ca1835f01a81d8f689a596e",
+    "file_objects": 8931,
+    "layers": 84,
+    "blocks": 119,
+    "types": {
+      "Brep": 2959,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 2064,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M64": {
+    "original_sha256": "15530fda1e5bf63cf111a833e66e7965a6eb229b0e0e2d18c5d6c99ffb49ee3d",
+    "public_3dm_sha256": "6482cd760a0743b593066227870e3fd8ec9fb73c780f665879aee2fc426eb3a8",
+    "file_objects": 8932,
+    "layers": 84,
+    "blocks": 119,
+    "types": {
+      "Brep": 2961,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 2063,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M65": {
+    "original_sha256": "0d25a55968d082d67c427bec7e7ec2281ec10ca82a229491b6b7ccf444492a24",
+    "public_3dm_sha256": "4aa0a3dc569ddb306f41ca0ed26c301810c22534c446a5509301cc2f2b6472d8",
+    "file_objects": 9082,
+    "layers": 84,
+    "blocks": 277,
+    "types": {
+      "Brep": 3417,
+      "InstanceReferenceGeometry": 3664,
+      "Extrusion": 1936,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M66": {
+    "original_sha256": "50ce9db44c1cb8b4996850af3c543b4f77e538011c280afe790c562e4928e256",
+    "public_3dm_sha256": "3fba58de66b048d5929edca5e8610b49046f408e7f825a25bb75d6d2be2f2fe7",
+    "file_objects": 9412,
+    "layers": 84,
+    "blocks": 368,
+    "types": {
+      "Brep": 3542,
+      "InstanceReferenceGeometry": 3869,
+      "Extrusion": 1936,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M67": {
+    "original_sha256": "8f152a17090478d1bf0e887f3cd859d67ca84e284661ba2e42a3895a1a194c2f",
+    "public_3dm_sha256": "54bfd14972e9444b7b322159428a295d14fd32a0c1f2ebbd7bc17c463b1cbf52",
+    "file_objects": 8893,
+    "layers": 84,
+    "blocks": 119,
+    "types": {
+      "Brep": 2876,
+      "InstanceReferenceGeometry": 3843,
+      "Extrusion": 2109,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M68": {
+    "original_sha256": "31331744863225232c52b7857d75b941c6f2dd855a56dde1b1c3a5f8711641b2",
+    "public_3dm_sha256": "3e22bae2ed31440421bc87d753d01604ade5058054fa19db476892715383033f",
+    "file_objects": 9003,
+    "layers": 84,
+    "blocks": 198,
+    "types": {
+      "Brep": 3165,
+      "InstanceReferenceGeometry": 3664,
+      "Extrusion": 2109,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M69": {
+    "original_sha256": "90a7e7ecd0d5d1d68da70e289769ff05a5dd70de9f6276c0bad8c00ab9f9d61e",
+    "public_3dm_sha256": "42d5a0c05213502bfe7e5c76f1f3ce238db9a39d698cda417cea5cfe51e5a43d",
+    "file_objects": 9273,
+    "layers": 84,
+    "blocks": 351,
+    "types": {
+      "Brep": 3524,
+      "InstanceReferenceGeometry": 3748,
+      "Extrusion": 1936,
+      "PolylineCurve": 39,
+      "PolyCurve": 1,
+      "Mesh": 23,
+      "LineCurve": 2
+    }
+  },
+  "M70": {
+    "original_sha256": "2845429cf30aabc6c39cfd41acb53ed9bbab46d8fbe2514d3ce7c5b79dabdd0e",
+    "public_3dm_sha256": "0117340c8031d277451d68623ad82e2223085fb04134f62a52a9a932dee50e3f",
+    "file_objects": 148623,
+    "layers": 176,
+    "blocks": 461,
+    "types": {
+      "TextEntity": 1629,
+      "ArcCurve": 19043,
+      "Point": 624,
+      "InstanceReferenceGeometry": 1590,
+      "LineCurve": 69285,
+      "Brep": 2362,
+      "PolylineCurve": 21879,
+      "PolyCurve": 3288,
+      "Hatch": 1506,
+      "NurbsCurve": 27238,
+      "LinearDimension": 179
+    }
+  },
+  "M71": {
+    "original_sha256": "afa43b3fbddd349f5994644148c3b0968992d585fb2e5c52df7444afa734ecf6",
+    "public_3dm_sha256": "441b159c0f8e817e7859769683341d104bc90d69c48af9c3db05943a2015b7d2",
+    "file_objects": 904,
+    "layers": 24,
+    "blocks": 0,
+    "types": {
+      "PolylineCurve": 246,
+      "PolyCurve": 658
+    }
+  },
+  "M72": {
+    "original_sha256": "0658c895b7e27a1bfeff0998367767b7683bfe2fa4445bd432a9844821c7d34c",
+    "public_3dm_sha256": "90c3bc3b4a364e9a7ddc65303a928d50f92d63b0bef2b82065d686431de02f6b",
+    "file_objects": 6067,
+    "layers": 57,
+    "blocks": 232,
+    "types": {
+      "Brep": 1198,
+      "InstanceReferenceGeometry": 3790,
+      "Extrusion": 1007,
+      "Mesh": 48,
+      "LineCurve": 2,
+      "PolylineCurve": 21,
+      "PolyCurve": 1
+    }
+  },
+  "M73": {
+    "original_sha256": "31f1de514d30b42548c682987e3ee230248b9ae78486389345a188753e73c3ad",
+    "public_3dm_sha256": "1c0c9d0c7f0f61a345c4f68e857a1f2c55702fd908529219f6df1b2b5511e359",
+    "file_objects": 320,
+    "layers": 4,
+    "blocks": 0,
+    "types": {
+      "PolylineCurve": 222,
+      "LineCurve": 98
+    }
+  },
+  "M74": {
+    "original_sha256": "fbcbcd321ddc27ede4adaf0607a5e03e9b7188ea729560314260c763534af436",
+    "public_3dm_sha256": "87136861d91cc257e1950437987ab89a3922253d0c78b0ebcf3a2eb94c41fbd2",
+    "file_objects": 10644,
+    "layers": 92,
+    "blocks": 120,
+    "types": {
+      "Brep": 3314,
+      "InstanceReferenceGeometry": 3965,
+      "Extrusion": 3320,
+      "PolylineCurve": 21,
+      "PolyCurve": 1,
+      "Mesh": 23
+    }
+  },
+  "C01": {
+    "original_sha256": "4bf3169af96bce0ed4c36a4a70995e75b4213c68d4ffdd586229a93d2caf552d",
+    "public_3dm_sha256": "3d8f375b664e0d3606c5d208dd96b3bb60eca662df37cdfad683370b45673afb",
+    "file_objects": 10884,
+    "layers": 98,
+    "blocks": 197,
+    "types": {
+      "Point": 84,
+      "TextEntity": 329,
+      "InstanceReferenceGeometry": 853,
+      "LineCurve": 6139,
+      "Brep": 14,
+      "ArcCurve": 1112,
+      "PolylineCurve": 1736,
+      "Mesh": 8,
+      "Hatch": 208,
+      "PolyCurve": 352,
+      "LinearDimension": 23,
+      "NurbsCurve": 25,
+      "AngularDimension": 1
+    }
+  },
+  "C02": {
+    "original_sha256": "4f7b17e218cec649f43a257c722f325d7170b9c9945c95c5e63494f9c281c9f6",
+    "public_3dm_sha256": "964c2d2e39a940c21c0cf84e944c7d7e1a044891a688c350a64a606c059b4f01",
+    "file_objects": 8392,
+    "layers": 81,
+    "blocks": 151,
+    "types": {
+      "TextEntity": 279,
+      "ArcCurve": 534,
+      "Point": 41,
+      "InstanceReferenceGeometry": 813,
+      "LineCurve": 4982,
+      "Brep": 12,
+      "Hatch": 201,
+      "PolylineCurve": 1248,
+      "PolyCurve": 247,
+      "LinearDimension": 10,
+      "NurbsCurve": 25
+    }
+  },
+  "C03": {
+    "original_sha256": "707f71748c3599ee0c6e83c7cd8089441e38816d6e0db503029200c53de3c5ef",
+    "public_3dm_sha256": "e6ff6f4f90d72d1b7a8b5c7482fe9328273a22a7d23676b0b4f1d6ed5d1c403e",
+    "file_objects": 165,
+    "layers": 15,
+    "blocks": 2,
+    "types": {
+      "TextEntity": 16,
+      "ArcCurve": 1,
+      "LineCurve": 110,
+      "PolylineCurve": 26,
+      "PolyCurve": 12
+    }
+  },
+  "C04": {
+    "original_sha256": "29a18118d73c8e7b97594aba63d83c35e35c8ab6080aad57244a732067f3fdbf",
+    "public_3dm_sha256": "8428b0938cf5f1bb4346b3b8e8e0af662c27511eb67875b82724bc3fcd56cd8d",
+    "file_objects": 25201,
+    "layers": 114,
+    "blocks": 461,
+    "types": {
+      "TextEntity": 905,
+      "ArcCurve": 1953,
+      "Point": 322,
+      "InstanceReferenceGeometry": 2877,
+      "LineCurve": 13911,
+      "Brep": 36,
+      "PolylineCurve": 3864,
+      "PolyCurve": 710,
+      "Hatch": 419,
+      "NurbsCurve": 104,
+      "LinearDimension": 100
+    }
+  },
+  "C05": {
+    "original_sha256": "933e575effe7666a59e50e1741477fb5bcbe304d8b319fca7f0d45221937f7f2",
+    "public_3dm_sha256": "65e4ac332f2c1251d6fe761ba066af314a051eaa708dc2f698df2e659ec1f453",
+    "file_objects": 11528,
+    "layers": 58,
+    "blocks": 342,
+    "types": {
+      "Point": 61,
+      "TextEntity": 210,
+      "InstanceReferenceGeometry": 1280,
+      "LineCurve": 8496,
+      "ArcCurve": 368,
+      "PolyCurve": 139,
+      "LinearDimension": 19,
+      "PolylineCurve": 891,
+      "Hatch": 21,
+      "Mesh": 8,
+      "NurbsCurve": 35
+    }
+  },
+  "C06": {
+    "original_sha256": "3635979be7ef020358879a5a4deae3ea3749b253e3c321dcce48bf00e8f05c2b",
+    "public_3dm_sha256": "8f963c556c47d13056bb5e4f7012babc7db2016050748da506d94ad0a7207944",
+    "file_objects": 304,
+    "layers": 16,
+    "blocks": 5,
+    "types": {
+      "TextEntity": 29,
+      "ArcCurve": 3,
+      "LineCurve": 188,
+      "PolyCurve": 19,
+      "PolylineCurve": 62,
+      "InstanceReferenceGeometry": 3
+    }
+  },
+  "C07": {
+    "original_sha256": "2dcbc532ab35ee79085622b3d72843c8334ca819e4664dc34e47a83f290a6b37",
+    "public_3dm_sha256": "2a7ee7e9d71a939308e7ca4d7d001f678eb0fdf32db48b2eaf2190391081d814",
+    "file_objects": 757,
+    "layers": 22,
+    "blocks": 47,
+    "types": {
+      "Point": 9,
+      "TextEntity": 13,
+      "InstanceReferenceGeometry": 74,
+      "LineCurve": 490,
+      "ArcCurve": 39,
+      "PolylineCurve": 107,
+      "PolyCurve": 15,
+      "LinearDimension": 3,
+      "Hatch": 1,
+      "NurbsCurve": 6
+    }
+  },
+  "C08": {
+    "original_sha256": "f72a64c9bb1626fc39ec965044f2814b0aa6a665d6cad1517e0ad635cc1453fe",
+    "public_3dm_sha256": "65f5c14fbdeacf2358d42d29761193dae0f1640bccd298dbd104243b4526d5ec",
+    "file_objects": 10884,
+    "layers": 98,
+    "blocks": 197,
+    "types": {
+      "Point": 84,
+      "TextEntity": 329,
+      "InstanceReferenceGeometry": 853,
+      "LineCurve": 6139,
+      "Brep": 14,
+      "ArcCurve": 1112,
+      "PolylineCurve": 1736,
+      "Mesh": 8,
+      "Hatch": 208,
+      "PolyCurve": 352,
+      "LinearDimension": 23,
+      "NurbsCurve": 25,
+      "AngularDimension": 1
+    }
+  },
+  "C09": {
+    "original_sha256": "3635979be7ef020358879a5a4deae3ea3749b253e3c321dcce48bf00e8f05c2b",
+    "public_3dm_sha256": "8f963c556c47d13056bb5e4f7012babc7db2016050748da506d94ad0a7207944",
+    "file_objects": 304,
+    "layers": 16,
+    "blocks": 5,
+    "types": {
+      "TextEntity": 29,
+      "ArcCurve": 3,
+      "LineCurve": 188,
+      "PolyCurve": 19,
+      "PolylineCurve": 62,
+      "InstanceReferenceGeometry": 3
+    }
+  },
+  "C10": {
+    "original_sha256": "8935efad3c3212e17356e197e37ea69bd0c6a6db3ad132e93549ba1eaa563a91",
+    "public_3dm_sha256": "35cb54206a7500df17eb1fa8a846081bde562344ac43b30c23fdb25304b249d9",
+    "file_objects": 165,
+    "layers": 13,
+    "blocks": 2,
+    "types": {
+      "TextEntity": 11,
+      "ArcCurve": 1,
+      "LineCurve": 135,
+      "PolylineCurve": 11,
+      "PolyCurve": 7
+    }
+  },
+  "C11": {
+    "original_sha256": "747e60905e49e78fbe06a0ade63a221d9872b760476732c28c9813d0e38bcafc",
+    "public_3dm_sha256": "a8ab28bcaf1661475275f3c56bbd6a6496737da4793efde1dc5dd71cabcbd125",
+    "file_objects": 14693,
+    "layers": 51,
+    "blocks": 303,
+    "types": {
+      "TextEntity": 167,
+      "ArcCurve": 412,
+      "LineCurve": 11966,
+      "InstanceReferenceGeometry": 1226,
+      "PolylineCurve": 722,
+      "NurbsCurve": 43,
+      "PolyCurve": 119,
+      "Point": 10,
+      "Mesh": 2,
+      "LinearDimension": 2,
+      "Hatch": 12,
+      "Extrusion": 12
+    }
+  },
+  "C12": {
+    "original_sha256": "9bfcba8c4660f73ed872bae9967b48da4391489be3ab6be803a337b0ce7a0bf8",
+    "public_3dm_sha256": "c386b947c6d1d1f8de95870fa7e07b193b3dd6c7aad92b38c52b5f12b9d7d3c5",
+    "file_objects": 11528,
+    "layers": 58,
+    "blocks": 342,
+    "types": {
+      "Point": 61,
+      "TextEntity": 210,
+      "InstanceReferenceGeometry": 1280,
+      "LineCurve": 8496,
+      "ArcCurve": 368,
+      "PolyCurve": 139,
+      "LinearDimension": 19,
+      "PolylineCurve": 891,
+      "Hatch": 21,
+      "Mesh": 8,
+      "NurbsCurve": 35
+    }
+  },
+  "C13": {
+    "original_sha256": "a70f76a3324e0e731ca5e5ea43e54b9db9b764ee7a12d3cc45d1a97c1ede81cc",
+    "public_3dm_sha256": "ce5221384b2ca2d90dbba6313548bf10c3740248c0e5bd39d5a8265aecab8192",
+    "file_objects": 12699,
+    "layers": 64,
+    "blocks": 313,
+    "types": {
+      "TextEntity": 134,
+      "ArcCurve": 798,
+      "Point": 20,
+      "InstanceReferenceGeometry": 2200,
+      "LineCurve": 6655,
+      "PolylineCurve": 2192,
+      "Hatch": 368,
+      "PolyCurve": 218,
+      "NurbsCurve": 98,
+      "LinearDimension": 4,
+      "Brep": 12
+    }
+  },
+  "C14": {
+    "original_sha256": "4eb389e240fa37d9e6a0b566b634c543ae81675191e26c8bb2856771eb4d7ff7",
+    "public_3dm_sha256": "3fcc2a9a7cb0b4638057c5d5b3d08f5cb70815551e4d0b101b3f1cf293fc9f4a",
+    "file_objects": 13661,
+    "layers": 66,
+    "blocks": 340,
+    "types": {
+      "TextEntity": 154,
+      "ArcCurve": 831,
+      "InstanceReferenceGeometry": 2295,
+      "PolylineCurve": 2301,
+      "LineCurve": 7330,
+      "PolyCurve": 244,
+      "Point": 20,
+      "Hatch": 366,
+      "NurbsCurve": 104,
+      "LinearDimension": 4,
+      "Brep": 12
+    }
+  },
+  "C15": {
+    "original_sha256": "91a0c148cfb04c5d5969357636c9e742872e0dfe04a4c64133871e0f7cec2a65",
+    "public_3dm_sha256": "e6ed1b129e8972fa3eb698da756184105665da9bd2cc7e9a988515966b664b22",
+    "file_objects": 52,
+    "layers": 5,
+    "blocks": 3,
+    "types": {
+      "LineCurve": 1,
+      "PolylineCurve": 37,
+      "TextEntity": 10,
+      "InstanceReferenceGeometry": 2,
+      "PolyCurve": 2
+    }
+  },
+  "C16": {
+    "original_sha256": "36e454268134390a0b8ae006a5ad47bde7b8e2d4687cb336b91eda4e5be748eb",
+    "public_3dm_sha256": "a83bb988bd93c7b76501bc30016b6917bad2dc8fe456ff265736389f019c18e8",
+    "file_objects": 1681,
+    "layers": 34,
+    "blocks": 53,
+    "types": {
+      "Point": 27,
+      "TextEntity": 44,
+      "InstanceReferenceGeometry": 146,
+      "LineCurve": 1189,
+      "ArcCurve": 67,
+      "PolyCurve": 27,
+      "LinearDimension": 9,
+      "PolylineCurve": 158,
+      "Hatch": 3,
+      "Mesh": 5,
+      "NurbsCurve": 6
+    }
+  },
+  "C17": {
+    "original_sha256": "eecf9615baef139958047c7b059811e36c9de0c419fb633747ce7643275d3804",
+    "public_3dm_sha256": "5e35d1511080834b73d48ee21f394f3ba0cbdf1676ff5d31ee631ae0debd2b33",
+    "file_objects": 2364,
+    "layers": 9,
+    "blocks": 4,
+    "types": {
+      "TextEntity": 17,
+      "ArcCurve": 11,
+      "LineCurve": 2152,
+      "InstanceReferenceGeometry": 5,
+      "PolylineCurve": 163,
+      "PolyCurve": 16
+    }
+  },
+  "C18": {
+    "original_sha256": "af8123c5f4f876668c37f5d0fe64881e77c569ce1b0e957509983171af9ea47e",
+    "public_3dm_sha256": "a24fec59001811ff8f058d103e8848d9cbdcf40b423af45881f87b314eb408f1",
+    "file_objects": 7364,
+    "layers": 34,
+    "blocks": 301,
+    "types": {
+      "TextEntity": 89,
+      "ArcCurve": 311,
+      "Point": 17,
+      "InstanceReferenceGeometry": 1064,
+      "LineCurve": 4555,
+      "Brep": 14,
+      "PolylineCurve": 1189,
+      "PolyCurve": 88,
+      "Hatch": 2,
+      "NurbsCurve": 31,
+      "LinearDimension": 3,
+      "AngularDimension": 1
+    }
+  },
+  "C19": {
+    "original_sha256": "9d0775e7796153ff84a8eb9f523dc291070dd5dd40392ffae0ece2ac91237926",
+    "public_3dm_sha256": "d2172b34a014ca4977404668e72a8fc1a7717e04696db97b3f2583ee123bdec4",
+    "file_objects": 6746,
+    "layers": 36,
+    "blocks": 271,
+    "types": {
+      "TextEntity": 55,
+      "ArcCurve": 275,
+      "Point": 10,
+      "InstanceReferenceGeometry": 970,
+      "LineCurve": 4901,
+      "Mesh": 8,
+      "PolylineCurve": 419,
+      "PolyCurve": 69,
+      "LinearDimension": 2,
+      "NurbsCurve": 25,
+      "Extrusion": 12
+    }
+  }
+}

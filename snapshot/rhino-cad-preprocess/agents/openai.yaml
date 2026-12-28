@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino CAD建模前处理"
+  short_description: "校正墙门窗CAD的尺寸与正交关系，核验闭环、区域交集及连续性"
+  default_prompt: "使用 $rhino-cad-preprocess 处理本项目各层墙门窗CAD，再交给相应构件技能建模。"

@@ -1,0 +1,7 @@
+{
+  "source_join_area": 362575234.8967088,
+  "expected_area": 367051225.7712263,
+  "exact_join_area": 367051225.7707306,
+  "faces": 177,
+  "reason": "original global welding/T-junction pass changes this branched CAD; exact-loop join used"
+}

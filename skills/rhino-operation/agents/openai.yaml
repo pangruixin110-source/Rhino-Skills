@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rhino｜建筑项目总控"
+  short_description: "统一基准模型、标高和部件协作，核验后集中截图保存与按授权交付"
+  default_prompt: "使用 $rhino-operation 按建筑部件组织本次任务，统一项目参数和修改清单，保留未授权构件并完成验收交付。"

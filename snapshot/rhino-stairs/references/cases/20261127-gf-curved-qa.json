@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-27",
+  "status": "historical executed Rhino evidence; skill maintenance only; pending user review",
+  "source_report_sha256": {
+    "south-gf-2f-curved-stairs-20261127/native-qa.json": "41ef0b1187ace5c4b9bc4c05d71bb4ba46f88e8d7f497465217f260561350df7",
+    "south-curved-stair-direction-20261127/validation.json": "54353b9c1d5bf7aba2a8ef78b43534f3f58b230092fbb779b9e8fae5634ae8df"
+  },
+  "uid180": {
+    "passed": true,
+    "objects": 6058,
+    "new_objects": 147,
+    "actual_arc_edges_preserved": 55,
+    "handrail_continuity_samples": 885,
+    "actual_post_surface_and_mesh_checks": 1279,
+    "unchanged_original_objects": 5911,
+    "BG01_opening_empty": true,
+    "connections": 24,
+    "new_groups": 23
+  },
+  "direction_correction": {
+    "passed": true,
+    "source_sha256": "8d0d6a743f020e664ecd9c989427a07b75db414962945ef53fc9475158c474a4",
+    "unchanged_objects": 6005,
+    "full_objects": 6059,
+    "single_objects": 54,
+    "direction": "Ascending +X from0 to4800; prior descending +X reversed",
+    "horizontal_faces": 33,
+    "risers": 32,
+    "rise": 150,
+    "skin_up": 10,
+    "nose_downhill_minus_X": 10,
+    "xy_control_unchanged": true,
+    "actual_arc_edges": 55,
+    "closed_solids": 35,
+    "nonmanifold_edges": 0,
+    "posts_verified": 227,
+    "host": "9.1.26315.13002",
+    "file_format": 8,
+    "selection_groups_verified": 3,
+    "actual_saved_face_post_checks": 227,
+    "max_foot_face_distance": 4.024768713861704e-07,
+    "saved_reopened": true
+  },
+  "final_archive": {
+    "single": {
+      "path": ".//南方某小学/20261127-首层至二层弧形楼梯方向纠正-独立楼梯-第2次修改.3dm",
+      "bytes": 1349330,
+      "sha256": "7c330d19d49fc4a28fa6265c01efc686fa1935087efbce48e09b641c3998c0a6"
+    },
+    "full": {
+      "path": ".//南方某小学/20261127-首层至二层弧形楼梯方向纠正-完整模型-第2次修改.3dm",
+      "bytes": 145139771,
+      "sha256": "b9124942edd78489e6f699ea9069e57100eb21f7014c36c840ab3a7694a556c2"
+    },
+    "gh": {
+      "path": ".//南方某小学/20261127-首层至二层弧形楼梯方向纠正-第1次修改.gh",
+      "bytes": 10098,
+      "sha256": "310cd009c109fdd3cf42c8b9d691f4504ca136823f99e41b96e66f425137fb38"
+    }
+  },
+  "original_archive": {
+    "path": ".//artifacts/south-gf-2f-curved-stairs-20261127/20261127-南方某小学-GF升板及景观梯坡-最终成果.zip",
+    "sha256": "50701cb8b5620d88707061109ec6d7a6539d791c0656966604b9caea9c729cfc",
+    "bytes": 27643205,
+    "desktop_model": ".//南方某小学/20261127-GF升板弧形楼梯及楼板梯坡更新-第6次修改.3dm",
+    "desktop_gh": ".//南方某小学/20261127-GF升板弧形楼梯及3F大台阶栏杆-第1次修改.gh",
+    "model_sha256": "8d0d6a743f020e664ecd9c989427a07b75db414962945ef53fc9475158c474a4",
+    "gh_sha256": "7908e86698e1dea68f68c2f528a77858bdaaf0a3558bf921ec4758db152777a1"
+  }
+}

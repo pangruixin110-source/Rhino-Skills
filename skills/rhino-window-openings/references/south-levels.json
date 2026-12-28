@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "building": "教学楼",
+      "floor": "B1",
+      "base": -8300,
+      "upper": -4500
+    },
+    {
+      "building": "教学楼",
+      "floor": "GF",
+      "base": -4500,
+      "upper": 0
+    },
+    {
+      "building": "教学楼",
+      "floor": "1F",
+      "base": 0,
+      "upper": 4800,
+      "sill": 0
+    },
+    {
+      "building": "教学楼",
+      "floor": "2F",
+      "base": 4800,
+      "upper": 8600
+    },
+    {
+      "building": "教学楼",
+      "floor": "3F",
+      "base": 8600,
+      "upper": 12400
+    },
+    {
+      "building": "教学楼",
+      "floor": "4F",
+      "base": 12400,
+      "upper": 16200
+    },
+    {
+      "building": "教学楼",
+      "floor": "5F",
+      "base": 16200,
+      "upper": 20000
+    },
+    {
+      "building": "教学楼",
+      "floor": "6F",
+      "base": 20000,
+      "upper": 23500
+    },
+    {
+      "building": "宿舍",
+      "floor": "3F",
+      "base": 8600,
+      "upper": 12200,
+      "mode": "fixed-size",
+      "sill": 1200,
+      "height": 1200
+    },
+    {
+      "building": "宿舍",
+      "floor": "4F",
+      "base": 12200,
+      "upper": 15800,
+      "mode": "fixed-size",
+      "sill": 1200,
+      "height": 1200
+    },
+    {
+      "building": "宿舍",
+      "floor": "5F",
+      "base": 15800,
+      "upper": 19400,
+      "mode": "fixed-size",
+      "sill": 1200,
+      "height": 1200
+    },
+    {
+      "building": "宿舍",
+      "floor": "6F",
+      "base": 19400,
+      "upper": 23000,
+      "mode": "fixed-size",
+      "sill": 1200,
+      "height": 1200
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "geometry": {
+    "measured_x_projection_min": 86.0,
+    "measured_x_projection_max": 86.0,
+    "measured_adjacent_row_dy_min": 84.0,
+    "measured_adjacent_row_dy_max": 84.0,
+    "measured_same_column_odd_row_min": 168.0,
+    "measured_same_column_odd_row_max": 168.0,
+    "count": 12637,
+    "min_radius": 5.0,
+    "max_radius": 60.0,
+    "same_column_odd_row_pitch": 168,
+    "row_pitch": 84,
+    "column_pitch": 172,
+    "odd_shift": 86,
+    "nearest_stagger_center_distance": 120.21647141718975,
+    "row_numbering": "bottom row=1; odd rows shift right",
+    "max_parity_grid_error": 1.4551915228366852e-11,
+    "bottom_count": 275,
+    "bottom_y_min": 824.9999832137983,
+    "bottom_y_max": 824.9999832137983,
+    "bottom_radius_min": 5.0,
+    "minimum_circle_gap": 0.2164714171897515,
+    "trimmed_top_count": 398,
+    "top_exceedance": 9.094947017729282e-12,
+    "all_breps_valid": true
+  },
+  "compatibility": {
+    "files": [
+      {
+        "format": "gh",
+        "opened_and_solved": true,
+        "count": 12637,
+        "restored_count": 12637,
+        "errors": []
+      },
+      {
+        "format": "ghx",
+        "opened_and_solved": true,
+        "count": 12637,
+        "restored_count": 12637,
+        "errors": []
+      }
+    ],
+    "min_radius_slider_test_5_6_5": true,
+    "x_projection_slider_test_86_100_86": true,
+    "same_column_odd_row_slider_test_168_180_168": true
+  },
+  "saved_model": {
+    "path": ".//中洲黄金台大厦/20261104-对数交错-168与86-第1次修改.3dm",
+    "generated": 12637,
+    "source_count": 37,
+    "total": 12674,
+    "all_valid": true,
+    "source_crc_equal": true,
+    "old_variant_count": 0,
+    "bytes": 39150317,
+    "layer_paths": [
+      "AI建模::对数交错-168竖距-86水平错位"
+    ]
+  }
+}

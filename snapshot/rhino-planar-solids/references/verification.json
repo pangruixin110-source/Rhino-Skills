@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "native_cases": 5,
+  "probes": 8,
+  "invalid_geometry_rejected": 4,
+  "reports": [
+    {
+      "name": "slab-hole",
+      "solid_count": 1,
+      "expected_volume": 3300000000.0,
+      "solids": [
+        {
+          "valid": true,
+          "solid": true,
+          "naked_edges": 0,
+          "faces": 10,
+          "planar_faces": 10,
+          "coplanar_internal_edges": 0,
+          "volume": 3300000000.000001
+        }
+      ]
+    },
+    {
+      "name": "staged-wall-door-window",
+      "solid_count": 1,
+      "expected_volume": 1990000000.0,
+      "solids": [
+        {
+          "valid": true,
+          "solid": true,
+          "naked_edges": 0,
+          "faces": 14,
+          "planar_faces": 14,
+          "coplanar_internal_edges": 0,
+          "volume": 1989999999.9999366
+        }
+      ]
+    },
+    {
+      "name": "two-disjoint-solids",
+      "solid_count": 2,
+      "expected_volume": 600000000.0,
+      "solids": [
+        {
+          "valid": true,
+          "solid": true,
+          "naked_edges": 0,
+          "faces": 6,
+          "planar_faces": 6,
+          "coplanar_internal_edges": 0,
+          "volume": 300000000.0000001
+        },
+        {
+          "valid": true,
+          "solid": true,
+          "naked_edges": 0,
+          "faces": 6,
+          "planar_faces": 6,
+          "coplanar_internal_edges": 0,
+          "volume": 300000000.00000006
+        }
+      ]
+    },
+    {
+      "name": "actual-dorm-wall-20261123",
+      "solid_count": 1,
+      "expected_volume": 116214711100.0,
+      "solids": [
+        {
+          "valid": true,
+          "solid": true,
+          "naked_edges": 0,
+          "faces": 682,
+          "planar_faces": 682,
+          "coplanar_internal_edges": 0,
+          "volume": 116214711100.0
+        }
+      ]
+    },
+    {
+      "name": "stair-profile",
+      "valid": true,
+      "solid": true,
+      "naked_edges": 0,
+      "faces": 10,
+      "planar_faces": 10,
+      "coplanar_internal_edges": 0,
+      "volume": 405000000.0000001
+    }
+  ],
+  "version": "9.1.26315.13002",
+  "document_objects_unchanged": true,
+  "document_modified_unchanged": true,
+  "fixture_source": "verify.py + verified 20261123 dorm wall plan",
+  "date": "2026-11-23",
+  "offline_checks": {
+    "planner_cases": 3,
+    "invalid_plans_rejected": 3,
+    "skill_structure_validation": true
+  },
+  "script_sha256": {
+    "planar_solids.py": "799f4f13b6e06f882e200fa70116abeecde3474480b05665d64a52c53f3db22a",
+    "verify.py": "82d794e2f04dfdb888cf50ab4704573d85343801a4de2fc611932b9a8e011998",
+    "plan_stages.py": "e04787967daff698357e6eedae046e6f98d5974d6a963d4118a86132b8cfb1f5"
+  },
+  "test_session_closed": true
+}
